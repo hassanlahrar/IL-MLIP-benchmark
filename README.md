@@ -67,4 +67,4 @@ The geometries are available at https://github.com/mccg-pas/group-wiki (`Databas
 
 Data produced in this work: CC BY 4.0. Scripts: MIT (see `LICENSE`).
 
-Contact: El Hassane Lahrar, lahrar.el@gmail.com
+Contact: El Hassane Lahrar
