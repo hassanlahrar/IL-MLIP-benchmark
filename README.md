@@ -2,7 +2,7 @@
 
 Data and scripts of the article
 
-> E. H. Lahrar, *From Ion Pairs to Clusters: What Does a Machine-Learned Interatomic Potential Need to Describe Ionic Liquids?* (submitted)
+> E. H. Lahrar, *From Ion Pairs to Clusters: What Does a Machine-Learned Interatomic Potential Need to Describe Ionic Liquids?
 
 Five potentials (UMA, MACE-OMol, MACE-POLAR-1, AIMNet2, AIMNet2-2025) are compared with CCSD(T)/CBS and
 ωB97M-V/def2-TZVPD for imidazolium and pyrrolidinium ionic liquids: ion pairs at contact, separated ions,
@@ -62,10 +62,6 @@ The IL174 geometries and correlation energies are not original to this work:
 
 The geometries are available at https://github.com/mccg-pas/group-wiki (`Databases/IL174`). The ions in
 `clusters.json` have the IL174 geometries.
-
-## Use of AI
-
-The scripts were written with the assistance of Claude (Anthropic). The calculations were run by the author.
 
 ## License
 
